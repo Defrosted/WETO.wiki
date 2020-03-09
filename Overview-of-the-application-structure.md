@@ -17,4 +17,4 @@ Basically the usual processing flow for a webpage follows the following flow:
 3. The end result is passed on to the JSP engine that bakes the data into the template
 4. The processed template is sent to the user's browser
 
-The database structure can comprise of multiple databases. The system utilizes a single "master" database that has the core data for running the system. Then there can be multiple separate databases with identical structure for the courses. The more in-depth information (tasks etc.) regarding a course is contained in one of the course databases.
+The database structure comprises of multiple databases (minimum of two). The system utilizes a single "master" database that has the core data for running the system. Then there can be multiple separate databases with identical structure for the courses. The more in-depth information (tasks etc.) regarding a course is contained in one of the course databases.
