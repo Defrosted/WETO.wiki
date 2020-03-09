@@ -1,0 +1,22 @@
+The Weto system has multiple account types with different levels of permissions each. The higher roles usually have all the permissions of the previous/lower levels.
+
+- Administrator
+  - In charge of managing the system overall
+    - Adds users
+    - Manages teacher roles
+    - Creates/deletes courses
+    - Manages news shown on the front page
+- Teacher
+  - In charge of managing individual courses
+    - Adds and manages tasks
+    - Manages course permissions
+    - Maintains course groups
+    - Grading, submission etc. management for tasks
+      - Teachers can generate grades, create review etc. instructions
+      - The system allows for auto-grading through automatic testing, used on some programming courses
+    - Task/course forums
+- Student
+  - Part-takes on courses, available actions are mandated by the permissions set by the teacher for that particular course
+    - Creates submissions for tasks
+    - May do peer-reviewing for the submissions of others if that's in use
+    - May part-take on the course forum
