@@ -1,6 +1,6 @@
 User access control in WETO is based on the tree structure of the pages. It is possible to specify the permissions (who can see the page and when) for each page separately (permission type `VIEW` in PermissionType.java). It is also possible to give page-specific permissions for:
 * submissions `(SUBMISSION)`,
-* peer reviewing `(GRADING)`, 
+* giving grades (used for students when peer reviewing) `(GRADING)`, 
 * viewing the results `(RESULTS)`,
 * challenging the grades `(GRADE_CHALLENGE)`,
 * replying to forum topics `(FORUM_REPLY)` and
