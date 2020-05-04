@@ -10,8 +10,8 @@ Here's the current database diagram for the course database schema:
 ![Weto master database diagram](images/weto_course_db.png)
 
 Short notes about some of the tables in the course database:
-- The tables with "replication" in their name are used to map tables in the course database to the master database
-  - For example the table useraccount holds data about users in the Weto system. This data is saved to master databases and replicated to each course database whenever the user is part-taking in some course there. The useraccountreplication essentially tells what the user's database IDs are in both the master database and the course database in question.
+- The tables with "replication" in their name are used to map table rows in a course database table to the corresponding master database table
+  - For example the table useraccount holds data about users in the Weto system. This data is saved to the master database and replicated to each course database whenever the user is part-taking in some course within that database. The useraccountreplication table essentially tells what the user's database IDs are in both the master database and the course database in question.
 - The Tag table doesn't store data for any single purpose. It is used to store data such as forum topics and messages, Quizes, Reviews and so on. The table has a type column that shows what kind of information a particular row stores. You can see all the types in the Java class TagType.
 
 ## Other useful information
