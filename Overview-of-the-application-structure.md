@@ -10,7 +10,7 @@ The application can loosely be divided into different parts:
   - Uses a "tile" system that's able to combine multiple JSP templates into one view that corresponds an action
 
 Basically the usual processing flow for a webpage follows the following flow:
-1. The browser asks for a page (with parameters if necessary)
+1. The browser asks for a page (with necessary parameters)
 2. Tomcat loads the corresponding Java action and executes it
     - The action does all the necessary processing and provides the data for the view templates
     - Data is handled using the model objects, that populate data from the PostgreSQL database
